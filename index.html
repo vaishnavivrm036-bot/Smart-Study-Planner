@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 Smart Study Planner</h1>
+    <p id="quote"></p>
+  </header>
+
+  <section class="task-input">
+    <input type="text" id="task" placeholder="Enter your study task..." />
+    <input type="date" id="deadline" />
+    <select id="priority">
+      <option value="High">High</option>
+      <option value="Medium">Medium</option>
+      <option value="Low">Low</option>
+    </select>
+    <button onclick="addTask()">Add Task</button>
+    <button onclick="clearAll()">Clear All</button>
+  </section>
+
+  <section class="task-list" id="taskList"></section>
+
+  <script src="quotes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
